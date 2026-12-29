@@ -1,0 +1,6 @@
+{
+  "name": "SIHAD (Sistem Informasi Kehadiran)",
+  "description": "Aplikasi SIHAD (Sistem Informasi Kehadiran) untuk manajemen presensi siswa berbasis RFID dan NIS, kelas, guru, rekap laporan PDF/Excel, serta sinkronisasi otomatis Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
